@@ -113,13 +113,36 @@
     await caches.delete(PARTS);
   }
 
-  const list = async (onTrouble) => JSON.parse(await (await persist('boot/list.json', { cache: 'no-store' }, null, onTrouble)).text());
+  const list = async (onTrouble) => JSON.parse(await (await persist(`boot/list.json?${Date.now()}`, { cache: 'no-store' }, null, onTrouble)).text());
 
+  /** Shows that a newer version is ready. Reloading swaps the app's files only;
+      the family's records live in the browser's database and stay as they are. */
+  function offer() {
+    if (document.getElementById('update')) return;
+    const en = navigator.language.startsWith('en'), b = document.createElement('button');
+    b.id = 'update';
+    b.dir = en ? 'ltr' : 'rtl';
+    b.textContent = en ? 'New version ready. Tap to update' : 'نسخة جديدة جاهزة، اضغط للتحديث';
+    b.onclick = () => { b.disabled = true; location.reload(); };
+    document.body.append(b);
+  }
+
+  let checking = false, checked = 0;
   async function update(current) {
-    const boot = JSON.parse(await (await get('boot/list.json', { cache: 'no-store' })).text());
-    if (boot.version === current) return;
-    await install(boot);
-    await (await caches.open(META)).put('next', new Response(boot.version));
+    if (checking || Date.now() - checked < 60000) return;
+    checking = true;
+    try {
+      const boot = JSON.parse(await (await get(`boot/list.json?${Date.now()}`, { cache: 'no-store' })).text());
+      const meta = await caches.open(META);
+      if (boot.version !== current && (await (await meta.match('next'))?.text()) !== boot.version) {
+        await install(boot);
+        await meta.put('next', new Response(boot.version));
+      }
+      if (boot.version !== current) offer();
+      checked = Date.now();
+    } finally {
+      checking = false;
+    }
   }
 
   async function controlled() {
@@ -134,7 +157,11 @@
   async function open() {
     const current = await (await (await caches.open(META)).match('current'))?.text();
     if (current) {
-      addEventListener('flutter-first-frame', () => setTimeout(() => update(current).catch(() => {}), 5000));
+      const check = () => update(current).catch(() => {});
+      addEventListener('flutter-first-frame', check);
+      // An installed app is often brought back rather than opened again.
+      document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
+      addEventListener('online', check);
       navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
       return;
     }

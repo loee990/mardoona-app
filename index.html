@@ -28,6 +28,10 @@
     #track { width: 200px; height: 6px; border-radius: 3px; background: #5E6C3A33; overflow: hidden; }
     #bar { width: 0; height: 100%; border-radius: 3px; background: #7C8C50; }
     #note { margin: 0; min-height: 1.5em; }
+    #update { position: fixed; z-index: 10; top: calc(env(safe-area-inset-top) + 10px); left: 16px; right: 16px; min-height: 48px; border: 0; border-radius: 16px; background: #5B6B32; color: #fff; font: 600 16px -apple-system, system-ui, sans-serif; box-shadow: 0 6px 20px #0004; animation: drop .26s ease-out; }
+    #update:active { transform: scale(.98); }
+    @keyframes drop { from { transform: translateY(-70px); } }
+    @media (prefers-reduced-motion: reduce) { #update { animation: none; } }
     @media (prefers-color-scheme: dark) { html, body { background: #1D2016; color: #E4E3D2; } }
   </style>
 </head>
