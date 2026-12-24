@@ -1849,5 +1849,4776 @@
     "Return the chicken and season."
    ]
   }
+ },
+ {
+  "key": "mung-soup",
+  "title": {
+   "ar": "شوربة ماش",
+   "en": "Mung bean soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 45,
+  "servings": 4,
+  "benefit": {
+   "ar": "بروتين نباتي وألياف",
+   "en": "Plant protein and fibre"
+  },
+  "ingredients": [
+   {
+    "ar": "ماش",
+    "en": "Mung beans",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": []
+   },
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "ربع كوب",
+     "en": "¼ cup"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "نصف حبة",
+     "en": "½"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "7 أكواب",
+     "en": "7 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الماش والرز جيداً وصفّهما.",
+    "قلّب البصل المفروم بالزيت 5 دقائق حتى يذبل.",
+    "أضف الماش والرز والجزر المقطع والماء، واتركه حتى يغلي.",
+    "خفف النار وغطِّ القدر 35 دقيقة حتى ينضج الماش تماماً، وحرّك أحياناً.",
+    "تبّله وقدّمه مع عصير الليمون."
+   ],
+   "en": [
+    "Rinse the mung beans and rice well and drain.",
+    "Soften the chopped onion in the oil for 5 minutes.",
+    "Add the mung beans, rice, sliced carrot and water and bring to a boil.",
+    "Lower the heat, cover and cook 35 minutes until the beans are fully soft, stirring now and then.",
+    "Season and serve with lemon juice."
+   ]
+  }
+ },
+ {
+  "key": "barley-soup",
+  "title": {
+   "ar": "شوربة شعير بالخضار",
+   "en": "Barley vegetable soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 60,
+  "servings": 5,
+  "benefit": {
+   "ar": "حبوب كاملة مشبعة",
+   "en": "Filling whole grain"
+  },
+  "ingredients": [
+   {
+    "ar": "شعير",
+    "en": "Barley",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "كوسا",
+    "en": "Zucchini",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "شجر"
+    ]
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "8 أكواب",
+     "en": "8 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الشعير وانقعه نصف ساعة إن أمكن، ثم صفّه.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف معجون الطماطة دقيقة.",
+    "أضف الشعير والماء، واتركه يغلي ثم يهدأ مغطى 30 دقيقة.",
+    "أضف الجزر والكوسا المقطعين واطبخ 15 دقيقة حتى ينضج كل شيء.",
+    "تبّل الشوربة وقدّمها ساخنة."
+   ],
+   "en": [
+    "Rinse the barley, soak for half an hour if you can, then drain.",
+    "Soften the chopped onion in the oil for 5 minutes, then stir in the tomato paste for a minute.",
+    "Add the barley and water, bring to a boil, then simmer covered for 30 minutes.",
+    "Add the chopped carrots and zucchini and cook 15 minutes until everything is tender.",
+    "Season and serve hot."
+   ]
+  }
+ },
+ {
+  "key": "tomato-soup",
+  "title": {
+   "ar": "شوربة طماطة بيتية",
+   "en": "Homemade tomato soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 35,
+  "servings": 4,
+  "benefit": {
+   "ar": "خضار طازجة وقليلة الدهن",
+   "en": "Fresh vegetables, low in fat"
+  },
+  "ingredients": [
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "8 ناضجة",
+     "en": "8 ripe"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فصان",
+     "en": "2 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "3 أكواب",
+     "en": "3 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل والجزر المقطعين بالزيت 5 دقائق.",
+    "أضف الثوم المهروس نصف دقيقة، ثم الطماطة المقطعة.",
+    "أضف الماء واتركها على نار هادئة 20 دقيقة.",
+    "اهرسها بالخلاط بعد أن تهدأ قليلاً، وتبّلها."
+   ],
+   "en": [
+    "Cook the chopped onion and carrot in the oil for 5 minutes.",
+    "Add the crushed garlic for half a minute, then the chopped tomatoes.",
+    "Add the water and simmer for 20 minutes.",
+    "Let it cool slightly, then blend and season."
+   ]
+  }
+ },
+ {
+  "key": "pumpkin-soup",
+  "title": {
+   "ar": "شوربة شجر أحمر",
+   "en": "Pumpkin soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "غنية بالخضار",
+   "en": "Rich in vegetables"
+  },
+  "ingredients": [
+   {
+    "ar": "شجر أحمر",
+    "en": "Pumpkin",
+    "amount": {
+     "ar": "كيلو مقشر",
+     "en": "1 kg, peeled"
+    },
+    "also": [
+     "يقطين",
+     "قرع"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فصان",
+     "en": "2 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "5 أكواب",
+     "en": "5 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قطّع الشجر الأحمر والبطاطا مكعبات.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف الثوم.",
+    "أضف المكعبات والماء، واتركها تغلي ثم تهدأ 25 دقيقة حتى تلين.",
+    "اهرسها بالخلاط وتبّلها."
+   ],
+   "en": [
+    "Cube the pumpkin and potato.",
+    "Soften the chopped onion in the oil for 5 minutes, then add the garlic.",
+    "Add the cubes and water, bring to a boil, then simmer 25 minutes until soft.",
+    "Blend and season."
+   ]
+  }
+ },
+ {
+  "key": "cauliflower-soup",
+  "title": {
+   "ar": "شوربة قرنابيط",
+   "en": "Cauliflower soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 35,
+  "servings": 4,
+  "benefit": {
+   "ar": "ناعمة بدون كريمة",
+   "en": "Smooth without cream"
+  },
+  "ingredients": [
+   {
+    "ar": "قرنابيط",
+    "en": "Cauliflower",
+    "amount": {
+     "ar": "رأس متوسط",
+     "en": "1 medium head"
+    },
+    "also": [
+     "قرنبيط",
+     "زهرة"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فصان",
+     "en": "2 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "5 أكواب",
+     "en": "5 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قسّم القرنابيط زهرات صغيرة واغسله جيداً.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف الثوم.",
+    "أضف القرنابيط والبطاطا المقطعة والماء، واطبخها 20 دقيقة حتى تلين.",
+    "اهرسها حتى تنعم، وتبّلها بالفلفل الأسود والكمون."
+   ],
+   "en": [
+    "Break the cauliflower into small florets and wash well.",
+    "Soften the chopped onion in the oil for 5 minutes, then add the garlic.",
+    "Add the cauliflower, cubed potato and water and cook 20 minutes until soft.",
+    "Blend until smooth and season with black pepper and cumin."
+   ]
+  }
+ },
+ {
+  "key": "freekeh-chicken",
+  "title": {
+   "ar": "شوربة فريك بالدجاج",
+   "en": "Freekeh chicken soup"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 60,
+  "servings": 5,
+  "benefit": {
+   "ar": "حبوب كاملة وبروتين",
+   "en": "Whole grain and protein"
+  },
+  "ingredients": [
+   {
+    "ar": "فريك",
+    "en": "Freekeh",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": []
+   },
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "نصف كيلو صدر",
+     "en": "500 g breast"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "8 أكواب",
+     "en": "8 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "نقِّ الفريك من الحصى، واغسله واتركه منقوعاً 20 دقيقة.",
+    "ضع الدجاج والماء في قدر، وأزل الرغوة عند الغليان، واطبخه 25 دقيقة.",
+    "أخرج الدجاج وتأكد أنه ناضج تماماً من الداخل، ثم قطّعه خيوطاً.",
+    "قلّب البصل بالزيت، ثم أضف الفريك المصفى والمرق، واطبخه 25 دقيقة.",
+    "أعد الدجاج إلى القدر، وتبّل الشوربة وقدّمها مع الليمون."
+   ],
+   "en": [
+    "Pick over the freekeh for stones, rinse, and soak for 20 minutes.",
+    "Put the chicken and water in a pot, skim as it boils, and cook for 25 minutes.",
+    "Lift out the chicken, check it is cooked through, and shred it.",
+    "Soften the onion in the oil, add the drained freekeh and the broth, and cook 25 minutes.",
+    "Return the chicken, season, and serve with lemon."
+   ]
+  }
+ },
+ {
+  "key": "okra-stew",
+  "title": {
+   "ar": "مرق بامية باللحم",
+   "en": "Okra and meat stew"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 90,
+  "servings": 5,
+  "benefit": {
+   "ar": "خضار وبروتين بقدر واحد",
+   "en": "Vegetables and protein in one pot"
+  },
+  "ingredients": [
+   {
+    "ar": "بامية",
+    "en": "Okra",
+    "amount": {
+     "ar": "كيلو",
+     "en": "1 kg"
+    },
+    "also": [
+     "باميا"
+    ]
+   },
+   {
+    "ar": "لحم",
+    "en": "Meat",
+    "amount": {
+     "ar": "نصف كيلو قليل الدهن",
+     "en": "500 g, lean"
+    },
+    "also": [
+     "لحم غنم",
+     "لحم عجل",
+     "beef",
+     "lamb"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "6 فصوص",
+     "en": "6 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "4 أكواب",
+     "en": "4 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق اللحم المكعب بالماء مغطى 50 دقيقة حتى يقارب النضج، وأزل الرغوة.",
+    "نظّف البامية وقص أطرافها دون أن تثقبها.",
+    "قلّب الثوم بالزيت، ثم أضف الطماطة المبشورة والمعجون 5 دقائق.",
+    "أضف اللحم مع مرقه والبامية، واطبخ 25 دقيقة على نار هادئة دون تحريك كثير.",
+    "أضف عصير الليمون وتبّله، وقدّمه مع كمية معتدلة من الرز."
+   ],
+   "en": [
+    "Simmer the cubed meat in the water, covered, for 50 minutes until nearly tender, skimming the top.",
+    "Trim the okra without piercing the pods.",
+    "Warm the garlic in the oil, then add the grated tomatoes and paste for 5 minutes.",
+    "Add the meat, its broth and the okra and simmer 25 minutes without stirring much.",
+    "Add the lemon juice, season, and serve with a modest portion of rice."
+   ]
+  }
+ },
+ {
+  "key": "green-bean-stew",
+  "title": {
+   "ar": "مرق فاصوليا خضراء",
+   "en": "Green bean stew"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 50,
+  "servings": 4,
+  "benefit": {
+   "ar": "ألياف وقليل الدهن",
+   "en": "Fibre, low in fat"
+  },
+  "ingredients": [
+   {
+    "ar": "فاصوليا خضراء",
+    "en": "Green beans",
+    "amount": {
+     "ar": "كيلو",
+     "en": "1 kg"
+    },
+    "also": [
+     "لوبيا خضراء"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "3 فصوص",
+     "en": "3 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الفاصوليا وقص أطرافها وقطّعها.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف الثوم.",
+    "أضف الطماطة المقطعة والمعجون واطبخهما 5 دقائق.",
+    "أضف الفاصوليا والماء، وغطِّ القدر 30 دقيقة حتى تلين.",
+    "تبّلها وقدّمها ساخنة أو بدرجة حرارة الغرفة."
+   ],
+   "en": [
+    "Wash, trim and cut the beans.",
+    "Soften the chopped onion in the oil for 5 minutes, then add the garlic.",
+    "Add the chopped tomatoes and paste and cook for 5 minutes.",
+    "Add the beans and water, cover, and cook 30 minutes until tender.",
+    "Season and serve hot or at room temperature."
+   ]
+  }
+ },
+ {
+  "key": "peas-stew",
+  "title": {
+   "ar": "مرق بزاليا بالجزر",
+   "en": "Pea and carrot stew"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "بروتين نباتي وخضار",
+   "en": "Plant protein and vegetables"
+  },
+  "ingredients": [
+   {
+    "ar": "بزاليا",
+    "en": "Peas",
+    "amount": {
+     "ar": "نصف كيلو",
+     "en": "500 g"
+    },
+    "also": [
+     "بازلاء"
+    ]
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فصان",
+     "en": "2 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "4 أكواب",
+     "en": "4 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قطّع الجزر والبطاطا مكعبات صغيرة.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف الثوم والمعجون.",
+    "أضف الجزر والبطاطا والماء، واطبخها 15 دقيقة.",
+    "أضف البزاليا واطبخها 10 دقائق حتى تنضج.",
+    "تبّل المرق وقدّمه."
+   ],
+   "en": [
+    "Dice the carrots and potato.",
+    "Soften the chopped onion in the oil for 5 minutes, then add the garlic and paste.",
+    "Add the carrots, potato and water and cook for 15 minutes.",
+    "Add the peas and cook 10 minutes until tender.",
+    "Season and serve."
+   ]
+  }
+ },
+ {
+  "key": "tepsi",
+  "title": {
+   "ar": "تبسي باذنجان باللحم بدون قلي",
+   "en": "Baked tepsi, no frying"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 75,
+  "servings": 5,
+  "benefit": {
+   "ar": "مشوي بدل القلي",
+   "en": "Roasted instead of fried"
+  },
+  "ingredients": [
+   {
+    "ar": "باذنجان",
+    "en": "Eggplant",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بيتنجان"
+    ]
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "400 غم",
+     "en": "400 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوب ونصف",
+     "en": "1½ cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 200 درجة مئوية.",
+    "قطّع الباذنجان والبطاطا شرائح، وادهنها بالزيت، واشوِها 25 دقيقة.",
+    "اخلط اللحم مع نصف البصل المبشور والبهارات، وشكّله أقراصاً صغيرة.",
+    "رتّب الباذنجان والبطاطا واللحم والطماطة والفلفل وباقي البصل في صينية.",
+    "حلّ المعجون بالماء وصبّه فوقها، وغطِّها واخبزها 30 دقيقة.",
+    "ارفع الغطاء 10 دقائق، وتأكد أن اللحم ناضج تماماً من الداخل."
+   ],
+   "en": [
+    "Heat the oven to 200°C.",
+    "Slice the eggplants and potatoes, brush with the oil and roast for 25 minutes.",
+    "Mix the meat with half the onion, grated, and the spices, and shape into small patties.",
+    "Layer the eggplant, potato, meat, tomatoes, pepper and remaining onion in a tray.",
+    "Stir the paste into the water, pour over, cover and bake for 30 minutes.",
+    "Uncover for 10 minutes and check the meat is cooked through."
+   ]
+  }
+ },
+ {
+  "key": "chicken-tashreeb",
+  "title": {
+   "ar": "تشريب دجاج بالخبز الأسمر",
+   "en": "Chicken tashreeb on whole wheat"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 65,
+  "servings": 5,
+  "benefit": {
+   "ar": "خبز كامل بدل الأبيض",
+   "en": "Whole wheat instead of white bread"
+  },
+  "ingredients": [
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "كيلو بدون جلد",
+     "en": "1 kg, skinless"
+    },
+    "also": []
+   },
+   {
+    "ar": "خبز أسمر",
+    "en": "Whole-wheat bread",
+    "amount": {
+     "ar": "رغيفان",
+     "en": "2 loaves"
+    },
+    "also": [
+     "خبز",
+     "صمون"
+    ]
+   },
+   {
+    "ar": "حمص",
+    "en": "Chickpeas",
+    "amount": {
+     "ar": "كوب مسلوق",
+     "en": "1 cup cooked"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "3 فصوص",
+     "en": "3 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "7 أكواب",
+     "en": "7 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل المقطع بالزيت 5 دقائق، ثم أضف الثوم.",
+    "أضف الدجاج والماء، واتركه حتى يغلي وأزل الرغوة.",
+    "أضف الطماطة والحمص والبهارات، واطبخه مغطى 45 دقيقة.",
+    "تأكد أن الدجاج ناضج تماماً ولا يبقى فيه لون وردي.",
+    "قطّع الخبز في صحن عميق، وصبّ المرق عليه، وضع الدجاج فوقه."
+   ],
+   "en": [
+    "Cook the sliced onions in the oil for 5 minutes, then add the garlic.",
+    "Add the chicken and water, bring to a boil and skim.",
+    "Add the tomatoes, chickpeas and spices and simmer covered for 45 minutes.",
+    "Check the chicken is fully cooked with no pink inside.",
+    "Tear the bread into a deep dish, ladle over the broth and top with the chicken."
+   ]
+  }
+ },
+ {
+  "key": "bagilla-egg",
+  "title": {
+   "ar": "باقلاء بالبيض",
+   "en": "Fava beans with eggs"
+  },
+  "slots": [
+   "breakfast",
+   "dinner"
+  ],
+  "minutes": 25,
+  "servings": 3,
+  "benefit": {
+   "ar": "فطور عراقي مشبع",
+   "en": "A filling Iraqi breakfast"
+  },
+  "ingredients": [
+   {
+    "ar": "باقلاء",
+    "en": "Fava beans",
+    "amount": {
+     "ar": "كوبان مسلوقة",
+     "en": "2 cups cooked"
+    },
+    "also": [
+     "باقلة",
+     "باگلة",
+     "فول"
+    ]
+   },
+   {
+    "ar": "بيض",
+    "en": "Eggs",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": []
+   },
+   {
+    "ar": "خبز أسمر",
+    "en": "Whole-wheat bread",
+    "amount": {
+     "ar": "رغيف",
+     "en": "1 loaf"
+    },
+    "also": [
+     "خبز",
+     "صمون"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الباقلاء مع قليل من مائها 10 دقائق.",
+    "قطّع الخبز في صحن، وبلّله بقليل من ماء الباقلاء.",
+    "وزّع الباقلاء فوق الخبز مع عصير الليمون.",
+    "اخفق البيض واطبخه بالزيت حتى ينضج تماماً، وضعه فوق الباقلاء.",
+    "رشّ البطنج أو النعناع اليابس وقدّمه ساخناً."
+   ],
+   "en": [
+    "Warm the fava beans in a little of their liquid for 10 minutes.",
+    "Tear the bread into a dish and moisten with some of the bean liquid.",
+    "Spoon the beans over with the lemon juice.",
+    "Beat the eggs, cook in the oil until fully set, and place on top.",
+    "Sprinkle with dried mint and serve hot."
+   ]
+  }
+ },
+ {
+  "key": "light-dolma",
+  "title": {
+   "ar": "دولمة خفيفة بالخضار",
+   "en": "Light vegetable dolma"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 110,
+  "servings": 6,
+  "benefit": {
+   "ar": "خضار أكثر وزيت أقل",
+   "en": "More vegetables, less oil"
+  },
+  "ingredients": [
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "300 غم",
+     "en": "300 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "6",
+     "en": "6"
+    },
+    "also": []
+   },
+   {
+    "ar": "كوسا",
+    "en": "Zucchini",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": [
+     "شجر"
+    ]
+   },
+   {
+    "ar": "سلق",
+    "en": "Chard",
+    "amount": {
+     "ar": "باقة",
+     "en": "1 bunch"
+    },
+    "also": [
+     "ورق عنب"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "4 فصوص",
+     "en": "4 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "3 ملاعق كبيرة",
+     "en": "3 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "3 أكواب",
+     "en": "3 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الرز واخلطه مع اللحم والطماطة المفرومة والمعجون والثوم والبهارات ونصف عصير الليمون.",
+    "اسلق البصل 10 دقائق وافصل طبقاته، واحفر الكوسا، واغسل السلق جيداً.",
+    "احشِ الخضار دون ضغط، لأن الرز ينتفخ، ولفّ ورق السلق.",
+    "رتّبها في قدر متين مع الزيت، وصبّ الماء وباقي الليمون.",
+    "اتركها على نار قوية 10 دقائق، ثم على نار هادئة مغطاة ساعة.",
+    "تأكد من نضج الرز واللحم، واتركها ترتاح 10 دقائق قبل قلبها."
+   ],
+   "en": [
+    "Rinse the rice and mix with the meat, chopped tomatoes, paste, garlic, spices and half the lemon juice.",
+    "Boil the onions 10 minutes and separate the layers, hollow the zucchini, and wash the chard well.",
+    "Fill loosely, since the rice swells, and roll the chard leaves.",
+    "Pack into a heavy pot with the oil and pour in the water and the rest of the lemon.",
+    "Cook on high for 10 minutes, then covered on low for one hour.",
+    "Check the rice and meat are cooked and rest 10 minutes before turning out."
+   ]
+  }
+ },
+ {
+  "key": "oven-kebab",
+  "title": {
+   "ar": "كباب بالفرن",
+   "en": "Oven kebab"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "مشوي بدون دهن إضافي",
+   "en": "Baked with no added fat"
+  },
+  "ingredients": [
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "نصف كيلو",
+     "en": "500 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "نصف باقة",
+     "en": "½ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 220 درجة مئوية.",
+    "ابشر البصل واعصره من مائه، وافرم المعدنوس.",
+    "اعجن اللحم مع البصل والمعدنوس والبهارات 3 دقائق.",
+    "شكّله أصابع على صينية مبطنة بورق، وضع الطماطة بجانبه.",
+    "اخبزه 20 دقيقة مع قلبه مرة، حتى ينضج تماماً من الداخل."
+   ],
+   "en": [
+    "Heat the oven to 220°C.",
+    "Grate the onion and squeeze it dry, and chop the parsley.",
+    "Knead the meat with the onion, parsley and spices for 3 minutes.",
+    "Shape into fingers on a lined tray with the tomatoes alongside.",
+    "Bake 20 minutes, turning once, until cooked through."
+   ]
+  }
+ },
+ {
+  "key": "masgouf",
+  "title": {
+   "ar": "سمك مسگوف بالفرن",
+   "en": "Oven masgouf"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 50,
+  "servings": 4,
+  "benefit": {
+   "ar": "سمك مشوي على الطريقة العراقية",
+   "en": "Iraqi-style roasted fish"
+  },
+  "ingredients": [
+   {
+    "ar": "سمك",
+    "en": "Fish",
+    "amount": {
+     "ar": "سمكة كيلو ونصف مفتوحة",
+     "en": "1.5 kg, butterflied"
+    },
+    "also": [
+     "سمج"
+    ]
+   },
+   {
+    "ar": "تمر هندي",
+    "en": "Tamarind",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 220 درجة مئوية.",
+    "حلّ التمر الهندي بقليل من الماء الدافئ وصفّه من البذور.",
+    "اخلطه مع الزيت والبهارات وادهن به وجه السمكة.",
+    "اشوِها على ورق خبز وجهها للأعلى 25 إلى 30 دقيقة.",
+    "شغّل الشواية العليا 5 دقائق حتى يتحمر الوجه، وتأكد أن اللحم أبيض ويتفتت بسهولة.",
+    "قدّمها مع الطماطة والبصل والليمون، وانتبه من العظام للأطفال."
+   ],
+   "en": [
+    "Heat the oven to 220°C.",
+    "Loosen the tamarind in a little warm water and strain out the seeds.",
+    "Mix with the oil and spices and brush over the flesh side.",
+    "Roast on baking paper, flesh side up, for 25 to 30 minutes.",
+    "Grill for 5 minutes to brown, and check the flesh is white and flakes easily.",
+    "Serve with tomato, onion and lemon, watching for bones when feeding children."
+   ]
+  }
+ },
+ {
+  "key": "light-biryani",
+  "title": {
+   "ar": "برياني دجاج خفيف",
+   "en": "Light chicken biryani"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 65,
+  "servings": 6,
+  "benefit": {
+   "ar": "خضار أكثر ودهن أقل",
+   "en": "More vegetables, less fat"
+  },
+  "ingredients": [
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "نصف كيلو مكعبات",
+     "en": "500 g, cubed"
+    },
+    "also": []
+   },
+   {
+    "ar": "بزاليا",
+    "en": "Peas",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "بازلاء"
+    ]
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "3 أكواب ونصف",
+     "en": "3½ cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الرز وانقعه 20 دقيقة.",
+    "قلّب البصل بالزيت، ثم أضف الدجاج وبهارات البرياني حتى يتغير لونه.",
+    "أضف الجزر والبطاطا المكعبة 5 دقائق.",
+    "أضف الرز المصفى والبزاليا والماء، واتركه يغلي.",
+    "غطِّ القدر على أهدأ نار 20 دقيقة، ثم أطفئها واتركه 10 دقائق.",
+    "تأكد أن الدجاج ناضج تماماً وقلّب البرياني بالشوكة."
+   ],
+   "en": [
+    "Rinse the rice and soak for 20 minutes.",
+    "Cook the onion in the oil, then add the chicken and biryani spices until it changes colour.",
+    "Add the diced carrots and potato for 5 minutes.",
+    "Add the drained rice, peas and water and bring to a boil.",
+    "Cover on the lowest heat for 20 minutes, then rest off the heat for 10.",
+    "Check the chicken is cooked through and fluff with a fork."
+   ]
+  }
+ },
+ {
+  "key": "timman-bagilla",
+  "title": {
+   "ar": "تمن باقلاء بالشبنت",
+   "en": "Rice with fava beans and dill"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 5,
+  "benefit": {
+   "ar": "أعشاب وبروتين نباتي",
+   "en": "Herbs and plant protein"
+  },
+  "ingredients": [
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "باقلاء",
+    "en": "Fava beans",
+    "amount": {
+     "ar": "كوبان خضراء مقشرة",
+     "en": "2 cups green, peeled"
+    },
+    "also": [
+     "باقلة",
+     "باگلة",
+     "فول"
+    ]
+   },
+   {
+    "ar": "شبنت",
+    "en": "Dill",
+    "amount": {
+     "ar": "باقة",
+     "en": "1 bunch"
+    },
+    "also": [
+     "شبت"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "3 أكواب",
+     "en": "3 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الرز وانقعه 20 دقيقة، وافرم الشبنت.",
+    "قلّب البصل المفروم بالزيت 5 دقائق، ثم أضف الباقلاء 5 دقائق.",
+    "أضف الماء واتركه يغلي، ثم أضف الرز المصفى والشبنت.",
+    "غطِّ القدر على نار هادئة 20 دقيقة حتى ينضج.",
+    "قدّمه مع لبن وسلطة."
+   ],
+   "en": [
+    "Rinse the rice, soak for 20 minutes, and chop the dill.",
+    "Soften the chopped onion in the oil for 5 minutes, then add the beans for 5 more.",
+    "Add the water, bring to a boil, then add the drained rice and dill.",
+    "Cover on low heat for 20 minutes until cooked.",
+    "Serve with yogurt and salad."
+   ]
+  }
+ },
+ {
+  "key": "mujaddara",
+  "title": {
+   "ar": "مجدرة عدس ورز",
+   "en": "Lentils and rice"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 50,
+  "servings": 4,
+  "benefit": {
+   "ar": "بروتين نباتي كامل",
+   "en": "Complete plant protein"
+  },
+  "ingredients": [
+   {
+    "ar": "عدس أسمر",
+    "en": "Brown lentils",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "عدس"
+    ]
+   },
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "4 أكواب",
+     "en": "4 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل العدس واطبخه بالماء 20 دقيقة.",
+    "قطّع البصل شرائح، وقلّبه بالزيت على نار هادئة 20 دقيقة حتى يصير ذهبياً.",
+    "أضف الرز المغسول ونصف البصل والكمون إلى العدس.",
+    "غطِّ القدر على نار هادئة 20 دقيقة حتى يتشرب الماء.",
+    "وزّع باقي البصل على الوجه وقدّمها مع لبن."
+   ],
+   "en": [
+    "Rinse the lentils and cook in the water for 20 minutes.",
+    "Slice the onions and cook slowly in the oil for 20 minutes until golden.",
+    "Add the rinsed rice, half the onions and cumin to the lentils.",
+    "Cover on low heat for 20 minutes until the water is absorbed.",
+    "Top with the remaining onions and serve with yogurt."
+   ]
+  }
+ },
+ {
+  "key": "oven-maqluba",
+  "title": {
+   "ar": "مقلوبة بخضار مشوية",
+   "en": "Maqluba with roasted vegetables"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 85,
+  "servings": 6,
+  "benefit": {
+   "ar": "الخضار مشوية وليست مقلية",
+   "en": "Vegetables roasted, not fried"
+  },
+  "ingredients": [
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "كيلو بدون جلد",
+     "en": "1 kg, skinless"
+    },
+    "also": []
+   },
+   {
+    "ar": "باذنجان",
+    "en": "Eggplant",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "بيتنجان"
+    ]
+   },
+   {
+    "ar": "قرنابيط",
+    "en": "Cauliflower",
+    "amount": {
+     "ar": "نصف رأس",
+     "en": "½ head"
+    },
+    "also": [
+     "قرنبيط",
+     "زهرة"
+    ]
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "6 أكواب",
+     "en": "6 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق الدجاج مع البصل والبهارات بالماء 35 دقيقة، واحتفظ بالمرق.",
+    "قطّع الخضار وادهنها بالزيت، واشوِها على 220 درجة مئوية 25 دقيقة.",
+    "اغسل الرز وانقعه 20 دقيقة.",
+    "رتّب الدجاج ثم الخضار ثم الرز في قدر، وصبّ 3 أكواب ونصفاً من المرق.",
+    "اتركها تغلي، ثم غطِّها على نار هادئة 25 دقيقة.",
+    "تأكد من نضج الدجاج، واتركها ترتاح 10 دقائق ثم اقلبها."
+   ],
+   "en": [
+    "Simmer the chicken with the onion and spices in the water for 35 minutes and keep the broth.",
+    "Slice the vegetables, brush with the oil and roast at 220°C for 25 minutes.",
+    "Rinse the rice and soak for 20 minutes.",
+    "Layer chicken, vegetables and rice in a pot and pour in 3½ cups of the broth.",
+    "Bring to a boil, then cover on low heat for 25 minutes.",
+    "Check the chicken is cooked, rest for 10 minutes and turn out."
+   ]
+  }
+ },
+ {
+  "key": "kofta-tomato",
+  "title": {
+   "ar": "كفتة بصلصة الطماطة",
+   "en": "Kofta in tomato sauce"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 50,
+  "servings": 4,
+  "benefit": {
+   "ar": "بالفرن وبصلصة بيتية",
+   "en": "Baked in homemade sauce"
+  },
+  "ingredients": [
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "نصف كيلو",
+     "en": "500 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "5",
+     "en": "5"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "ربع باقة",
+     "en": "¼ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فصان",
+     "en": "2 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 200 درجة مئوية.",
+    "اخلط اللحم مع البصل المبشور والمعدنوس والبهارات وشكّله كرات.",
+    "اهرس الطماطة مع الثوم والزيت.",
+    "ضع شرائح البطاطا والكفتة في صينية وصبّ الصلصة عليها.",
+    "غطِّها واخبزها 30 دقيقة، ثم 10 دقائق دون غطاء.",
+    "تأكد أن الكفتة ناضجة تماماً من الداخل."
+   ],
+   "en": [
+    "Heat the oven to 200°C.",
+    "Mix the meat with the grated onion, parsley and spices and roll into balls.",
+    "Blend the tomatoes with the garlic and oil.",
+    "Put the sliced potatoes and kofta in a tray and pour over the sauce.",
+    "Cover and bake for 30 minutes, then 10 minutes uncovered.",
+    "Check the kofta are cooked through."
+   ]
+  }
+ },
+ {
+  "key": "home-shawarma",
+  "title": {
+   "ar": "شاورما دجاج بيتية",
+   "en": "Homemade chicken shawarma"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "بدون دهن الشوي الجاهز",
+   "en": "Without the takeaway fat"
+  },
+  "ingredients": [
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "نصف كيلو صدر",
+     "en": "500 g breast"
+    },
+    "also": []
+   },
+   {
+    "ar": "لبن",
+    "en": "Yogurt",
+    "amount": {
+     "ar": "نصف كوب",
+     "en": "½ cup"
+    },
+    "also": [
+     "روب",
+     "زبادي"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "3 فصوص",
+     "en": "3 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "خبز أسمر",
+    "en": "Whole-wheat bread",
+    "amount": {
+     "ar": "4 أرغفة صغيرة",
+     "en": "4 small loaves"
+    },
+    "also": [
+     "خبز",
+     "صمون"
+    ]
+   },
+   {
+    "ar": "خيار",
+    "en": "Cucumber",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قطّع الدجاج شرائح رفيعة، وتبّله باللبن والليمون والثوم وبهارات الشاورما.",
+    "اتركه في الثلاجة نصف ساعة أو أكثر.",
+    "سخّن المقلاة مع الزيت، واطبخ الدجاج على نار قوية 10 دقائق حتى ينضج تماماً.",
+    "وزّعه في الخبز مع الخيار والطماطة."
+   ],
+   "en": [
+    "Slice the chicken thinly and marinate in the yogurt, lemon, garlic and shawarma spices.",
+    "Chill for half an hour or longer.",
+    "Heat a pan with the oil and cook the chicken on high for 10 minutes until fully done.",
+    "Serve in the bread with cucumber and tomato."
+   ]
+  }
+ },
+ {
+  "key": "yogurt-chicken",
+  "title": {
+   "ar": "دجاج مشوي بتتبيلة اللبن",
+   "en": "Yogurt-marinated chicken"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 55,
+  "servings": 4,
+  "benefit": {
+   "ar": "طري وقليل الدهن",
+   "en": "Tender and low in fat"
+  },
+  "ingredients": [
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "كيلو بدون جلد",
+     "en": "1 kg, skinless"
+    },
+    "also": []
+   },
+   {
+    "ar": "لبن",
+    "en": "Yogurt",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "روب",
+     "زبادي"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "4 فصوص",
+     "en": "4 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اخلط اللبن والثوم والليمون والبهارات، وتبّل بها الدجاج ساعة في الثلاجة.",
+    "سخّن الفرن على 200 درجة مئوية.",
+    "رتّب الدجاج على صينية واشوِه 40 دقيقة.",
+    "تأكد أنه ناضج تماماً ولا يبقى فيه لون وردي، وقدّمه مع سلطة."
+   ],
+   "en": [
+    "Mix the yogurt, garlic, lemon and spices and marinate the chicken for an hour in the fridge.",
+    "Heat the oven to 200°C.",
+    "Arrange on a tray and roast for 40 minutes.",
+    "Check it is fully cooked with no pink inside, and serve with salad."
+   ]
+  }
+ },
+ {
+  "key": "chicken-tikka",
+  "title": {
+   "ar": "تكة دجاج بالخضار",
+   "en": "Chicken tikka with vegetables"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "بروتين عالي وخضار مشوية",
+   "en": "High protein with roasted vegetables"
+  },
+  "ingredients": [
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "نصف كيلو مكعبات",
+     "en": "500 g, cubed"
+    },
+    "also": []
+   },
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "تبّل الدجاج بالليمون والزيت والبهارات 20 دقيقة في الثلاجة.",
+    "سخّن الفرن على 220 درجة مئوية، وانقع الأسياخ الخشبية بالماء.",
+    "رتّب الدجاج والفلفل والبصل والطماطة على الأسياخ.",
+    "اشوِها 18 إلى 20 دقيقة مع قلبها مرة، حتى ينضج الدجاج تماماً."
+   ],
+   "en": [
+    "Marinate the chicken in the lemon, oil and spices for 20 minutes in the fridge.",
+    "Heat the oven to 220°C and soak wooden skewers in water.",
+    "Thread the chicken, pepper, onion and tomato onto the skewers.",
+    "Roast 18 to 20 minutes, turning once, until the chicken is fully cooked."
+   ]
+  }
+ },
+ {
+  "key": "chicken-pasta",
+  "title": {
+   "ar": "معكرونة بالدجاج والخضار",
+   "en": "Chicken vegetable pasta"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 35,
+  "servings": 4,
+  "benefit": {
+   "ar": "صلصة طماطة بيتية بدون كريمة",
+   "en": "Homemade tomato sauce, no cream"
+  },
+  "ingredients": [
+   {
+    "ar": "معكرونة",
+    "en": "Pasta",
+    "amount": {
+     "ar": "300 غم سمراء إن وجدت",
+     "en": "300 g, whole wheat if possible"
+    },
+    "also": [
+     "مكرونة",
+     "سباغيتي",
+     "spaghetti"
+    ]
+   },
+   {
+    "ar": "دجاج",
+    "en": "Chicken",
+    "amount": {
+     "ar": "300 غم صدر",
+     "en": "300 g breast"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "5",
+     "en": "5"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "كوسا",
+    "en": "Zucchini",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "شجر"
+    ]
+   },
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "3 فصوص",
+     "en": "3 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق المعكرونة حسب تعليمات العلبة، واحتفظ بنصف كوب من مائها.",
+    "اطبخ مكعبات الدجاج بالزيت 8 دقائق حتى تنضج تماماً.",
+    "أضف الثوم والفلفل والكوسا 5 دقائق.",
+    "أضف الطماطة المهروسة واتركها 10 دقائق.",
+    "اخلط المعكرونة بالصلصة مع قليل من ماء السلق."
+   ],
+   "en": [
+    "Cook the pasta as the packet says, keeping half a cup of the water.",
+    "Cook the cubed chicken in the oil for 8 minutes until fully done.",
+    "Add the garlic, pepper and zucchini for 5 minutes.",
+    "Add the crushed tomatoes and simmer for 10 minutes.",
+    "Toss the pasta in the sauce with a little of its water."
+   ]
+  }
+ },
+ {
+  "key": "bread-pizza",
+  "title": {
+   "ar": "بيتزا الخبز الأسمر",
+   "en": "Whole-wheat bread pizza"
+  },
+  "slots": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "minutes": 20,
+  "servings": 3,
+  "benefit": {
+   "ar": "بيتزا سريعة بخضار أكثر",
+   "en": "Quick pizza with more vegetables"
+  },
+  "ingredients": [
+   {
+    "ar": "خبز أسمر",
+    "en": "Whole-wheat bread",
+    "amount": {
+     "ar": "3 أرغفة صغيرة",
+     "en": "3 small loaves"
+    },
+    "also": [
+     "خبز",
+     "صمون"
+    ]
+   },
+   {
+    "ar": "جبن أبيض",
+    "en": "White cheese",
+    "amount": {
+     "ar": "100 غم",
+     "en": "100 g"
+    },
+    "also": [
+     "جبن"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة صغيرة",
+     "en": "1 tsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 200 درجة مئوية.",
+    "اخلط المعجون مع الزيت وقليل من الماء والزعتر، وادهن به الخبز.",
+    "وزّع الطماطة والفلفل المقطعين ثم الجبن.",
+    "اخبزها 8 إلى 10 دقائق حتى يذوب الجبن."
+   ],
+   "en": [
+    "Heat the oven to 200°C.",
+    "Mix the paste with the oil, a little water and thyme, and spread on the bread.",
+    "Top with sliced tomato and pepper, then the cheese.",
+    "Bake 8 to 10 minutes until the cheese melts."
+   ]
+  }
+ },
+ {
+  "key": "stuffed-peppers",
+  "title": {
+   "ar": "فلفل محشي",
+   "en": "Stuffed peppers"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 65,
+  "servings": 4,
+  "benefit": {
+   "ar": "وجبة كاملة بحبة وحدة",
+   "en": "A full meal in one pepper"
+  },
+  "ingredients": [
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "6",
+     "en": "6"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "250 غم",
+     "en": "250 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "معجون طماطة",
+    "en": "Tomato paste",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل واللحم بالزيت حتى يتغير لون اللحم.",
+    "أضف الرز المغسول والطماطة المفرومة والبهارات، وارفع القدر عن النار.",
+    "افتح رؤوس الفلفل ونظّفه، واحشه إلى ثلاثة أرباعه.",
+    "رتّبه في قدر، وصبّ حوله الماء مع المعجون.",
+    "اطبخه مغطى على نار هادئة 40 دقيقة حتى ينضج الرز واللحم تماماً."
+   ],
+   "en": [
+    "Cook the onion and meat in the oil until the meat changes colour.",
+    "Add the rinsed rice, chopped tomatoes and spices and take off the heat.",
+    "Open and clean the peppers and fill three-quarters full.",
+    "Stand them in a pot and pour the water mixed with the paste around them.",
+    "Cover and simmer 40 minutes until the rice and meat are fully cooked."
+   ]
+  }
+ },
+ {
+  "key": "baked-potato-chap",
+  "title": {
+   "ar": "بطاطا چاب بالفرن",
+   "en": "Baked potato chap"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 70,
+  "servings": 5,
+  "benefit": {
+   "ar": "بالفرن بدل القلي",
+   "en": "Baked instead of fried"
+  },
+  "ingredients": [
+   {
+    "ar": "بطاطا",
+    "en": "Potato",
+    "amount": {
+     "ar": "كيلو",
+     "en": "1 kg"
+    },
+    "also": [
+     "بتيتة",
+     "بطاطس"
+    ]
+   },
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "300 غم",
+     "en": "300 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "نصف باقة",
+     "en": "½ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "بيض",
+    "en": "Eggs",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق البطاطا بقشرها حتى تلين، ثم قشّرها واهرسها واتركها تبرد.",
+    "اطبخ اللحم مع البصل والبهارات حتى ينضج تماماً، ثم أضف المعدنوس.",
+    "اعجن البطاطا مع البيضة، وشكّلها أقراصاً واحشها باللحم.",
+    "ادهن الأقراص بالزيت وضعها على صينية.",
+    "اخبزها على 220 درجة مئوية 25 دقيقة مع قلبها مرة حتى تتحمر."
+   ],
+   "en": [
+    "Boil the potatoes in their skins until soft, then peel, mash and cool.",
+    "Cook the meat with the onion and spices until fully done, then add the parsley.",
+    "Knead the potato with the egg, shape into patties and fill with the meat.",
+    "Brush with the oil and set on a tray.",
+    "Bake at 220°C for 25 minutes, turning once, until golden."
+   ]
+  }
+ },
+ {
+  "key": "chickpea-curry",
+  "title": {
+   "ar": "كاري الحمص",
+   "en": "Chickpea curry"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 35,
+  "servings": 4,
+  "benefit": {
+   "ar": "وجبة نباتية مشبعة",
+   "en": "A filling plant meal"
+  },
+  "ingredients": [
+   {
+    "ar": "حمص",
+    "en": "Chickpeas",
+    "amount": {
+     "ar": "3 أكواب مسلوقة",
+     "en": "3 cups cooked"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "3 فصوص",
+     "en": "3 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل المفروم بالزيت 7 دقائق حتى يصير ذهبياً.",
+    "أضف الثوم وملعقة كبيرة كاري وقلّبهما دقيقة.",
+    "أضف الطماطة المفرومة واطبخها 8 دقائق.",
+    "أضف الحمص والماء، واتركه على نار هادئة 15 دقيقة.",
+    "اهرس بعض الحبات حتى تتكاثف الصلصة، وقدّمه مع الرز."
+   ],
+   "en": [
+    "Cook the chopped onion in the oil for 7 minutes until golden.",
+    "Add the garlic and a tablespoon of curry powder for a minute.",
+    "Add the chopped tomatoes and cook for 8 minutes.",
+    "Add the chickpeas and water and simmer for 15 minutes.",
+    "Mash a few chickpeas to thicken, and serve with rice."
+   ]
+  }
+ },
+ {
+  "key": "lentil-salad",
+  "title": {
+   "ar": "سلطة العدس الأسمر",
+   "en": "Brown lentil salad"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 35,
+  "servings": 4,
+  "benefit": {
+   "ar": "ألياف وبروتين نباتي",
+   "en": "Fibre and plant protein"
+  },
+  "ingredients": [
+   {
+    "ar": "عدس أسمر",
+    "en": "Brown lentils",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "عدس"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "خيار",
+    "en": "Cucumber",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "نصف حبة",
+     "en": "½"
+    },
+    "also": []
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "نصف باقة",
+     "en": "½ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق العدس 20 إلى 25 دقيقة حتى ينضج دون أن يتفتت، ثم صفّه وبرّده.",
+    "قطّع الطماطة والخيار والبصل صغيراً، وافرم المعدنوس.",
+    "اخلط الليمون والزيت والكمون.",
+    "اخلط كل شيء وقدّمها باردة."
+   ],
+   "en": [
+    "Boil the lentils 20 to 25 minutes until tender but whole, then drain and cool.",
+    "Dice the tomatoes, cucumbers and onion and chop the parsley.",
+    "Whisk the lemon, oil and cumin.",
+    "Mix everything and serve cold."
+   ]
+  }
+ },
+ {
+  "key": "beet-yogurt",
+  "title": {
+   "ar": "سلطة شوندر باللبن",
+   "en": "Beetroot yogurt salad"
+  },
+  "slots": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "minutes": 50,
+  "servings": 4,
+  "benefit": {
+   "ar": "لون طبيعي وألياف",
+   "en": "Natural colour and fibre"
+  },
+  "ingredients": [
+   {
+    "ar": "شوندر",
+    "en": "Beetroot",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "شمندر"
+    ]
+   },
+   {
+    "ar": "لبن",
+    "en": "Yogurt",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [
+     "روب",
+     "زبادي"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فص",
+     "en": "1 clove"
+    },
+    "also": []
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اسلق الشوندر بقشره 40 دقيقة حتى يلين، ثم برّده وقشّره.",
+    "قطّعه مكعبات صغيرة أو ابشره.",
+    "اخلط اللبن مع الثوم المهروس.",
+    "اخلطه بالشوندر وقدّمه بارداً."
+   ],
+   "en": [
+    "Boil the beets in their skins for 40 minutes until tender, then cool and peel.",
+    "Dice small or grate.",
+    "Mix the yogurt with the crushed garlic.",
+    "Fold in the beets and serve cold."
+   ]
+  }
+ },
+ {
+  "key": "yogurt-slaw",
+  "title": {
+   "ar": "سلطة لهانة باللبن",
+   "en": "Cabbage slaw with yogurt"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 15,
+  "servings": 4,
+  "benefit": {
+   "ar": "لبن بدل المايونيز",
+   "en": "Yogurt instead of mayonnaise"
+  },
+  "ingredients": [
+   {
+    "ar": "لهانة",
+    "en": "Cabbage",
+    "amount": {
+     "ar": "ربع رأس",
+     "en": "¼ head"
+    },
+    "also": [
+     "ملفوف"
+    ]
+   },
+   {
+    "ar": "جزر",
+    "en": "Carrot",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "لبن",
+    "en": "Yogurt",
+    "amount": {
+     "ar": "نصف كوب",
+     "en": "½ cup"
+    },
+    "also": [
+     "روب",
+     "زبادي"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "نصف حبة",
+     "en": "½"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل اللهانة وقطّعها شرائح رفيعة، وابشر الجزر.",
+    "اخلط اللبن مع الليمون والفلفل الأسود.",
+    "اخلط الصلصة مع الخضار واتركها 10 دقائق في الثلاجة."
+   ],
+   "en": [
+    "Wash and finely slice the cabbage and grate the carrots.",
+    "Mix the yogurt with the lemon and black pepper.",
+    "Toss with the vegetables and chill for 10 minutes."
+   ]
+  }
+ },
+ {
+  "key": "kidney-salad",
+  "title": {
+   "ar": "سلطة فاصوليا حمراء وذرة",
+   "en": "Red bean and corn salad"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 15,
+  "servings": 4,
+  "benefit": {
+   "ar": "وجبة باردة مشبعة",
+   "en": "A filling cold meal"
+  },
+  "ingredients": [
+   {
+    "ar": "فاصوليا حمراء",
+    "en": "Red kidney beans",
+    "amount": {
+     "ar": "كوبان مسلوقة أو معلبة",
+     "en": "2 cups, cooked or canned"
+    },
+    "also": []
+   },
+   {
+    "ar": "ذرة",
+    "en": "Corn",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "فلفل حلو",
+    "en": "Bell pepper",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "فلفل"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "إذا كانت الفاصوليا يابسة، انقعها ليلة، ثم اغلِها بماء جديد غلياناً قوياً 10 دقائق وأكمل طبخها حتى تلين تماماً. لا تأكلها نيئة.",
+    "صفِّ الفاصوليا والذرة واغسلهما.",
+    "قطّع الطماطة والفلفل صغيراً.",
+    "اخلط الكل مع الليمون والزيت والكمون."
+   ],
+   "en": [
+    "If the beans are dried, soak overnight, boil hard in fresh water for 10 minutes, then cook until fully soft. Never eat them raw.",
+    "Drain and rinse the beans and corn.",
+    "Dice the tomatoes and pepper.",
+    "Toss everything with the lemon, oil and cumin."
+   ]
+  }
+ },
+ {
+  "key": "baked-falafel",
+  "title": {
+   "ar": "فلافل بالفرن",
+   "en": "Baked falafel"
+  },
+  "slots": [
+   "breakfast",
+   "dinner",
+   "snack"
+  ],
+  "minutes": 50,
+  "servings": 5,
+  "benefit": {
+   "ar": "نفس الطعم بزيت أقل",
+   "en": "The same taste with less oil"
+  },
+  "ingredients": [
+   {
+    "ar": "حمص يابس",
+    "en": "Dried chickpeas",
+    "amount": {
+     "ar": "كوبان منقوع ليلة",
+     "en": "2 cups, soaked overnight"
+    },
+    "also": [
+     "حمص"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "4 فصوص",
+     "en": "4 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "باقة",
+     "en": "1 bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "3 ملاعق كبيرة",
+     "en": "3 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "صفِّ الحمص المنقوع جيداً دون سلقه.",
+    "اطحنه مع البصل والثوم والمعدنوس والكمون والكزبرة حتى يتماسك.",
+    "برّد الخليط 20 دقيقة، ثم شكّله أقراصاً صغيرة.",
+    "ادهن الصينية والأقراص بالزيت.",
+    "اخبزها على 200 درجة مئوية 25 دقيقة مع قلبها في المنتصف حتى تتحمر وتنضج من الداخل."
+   ],
+   "en": [
+    "Drain the soaked chickpeas well without boiling them.",
+    "Grind with the onion, garlic, parsley, cumin and coriander until it holds together.",
+    "Chill for 20 minutes, then shape into small patties.",
+    "Oil the tray and the patties.",
+    "Bake at 200°C for 25 minutes, turning halfway, until brown and cooked inside."
+   ]
+  }
+ },
+ {
+  "key": "baba-ghanoush",
+  "title": {
+   "ar": "بابا غنوج",
+   "en": "Baba ghanoush"
+  },
+  "slots": [
+   "breakfast",
+   "dinner",
+   "snack"
+  ],
+  "minutes": 45,
+  "servings": 4,
+  "benefit": {
+   "ar": "مقبلات خفيفة",
+   "en": "A light dip"
+  },
+  "ingredients": [
+   {
+    "ar": "باذنجان",
+    "en": "Eggplant",
+    "amount": {
+     "ar": "2 كبار",
+     "en": "2 large"
+    },
+    "also": [
+     "بيتنجان"
+    ]
+   },
+   {
+    "ar": "طحينة",
+    "en": "Tahini",
+    "amount": {
+     "ar": "3 ملاعق كبيرة",
+     "en": "3 tbsp"
+    },
+    "also": [
+     "راشي"
+    ]
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "فص",
+     "en": "1 clove"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اثقب الباذنجان بالشوكة واشوِه على 220 درجة مئوية 35 دقيقة حتى يلين تماماً.",
+    "برّده وقشّره وصفّه من مائه.",
+    "اهرسه مع الطحينة والليمون والثوم.",
+    "قدّمه مع زيت الزيتون."
+   ],
+   "en": [
+    "Pierce the eggplants and roast at 220°C for 35 minutes until completely soft.",
+    "Cool, peel and drain.",
+    "Mash with the tahini, lemon and garlic.",
+    "Serve with olive oil."
+   ]
+  }
+ },
+ {
+  "key": "makhlama",
+  "title": {
+   "ar": "مخلمة عراقية",
+   "en": "Iraqi makhlama"
+  },
+  "slots": [
+   "breakfast",
+   "dinner"
+  ],
+  "minutes": 30,
+  "servings": 3,
+  "benefit": {
+   "ar": "فطور غني بالبروتين",
+   "en": "A protein-rich breakfast"
+  },
+  "ingredients": [
+   {
+    "ar": "لحم مفروم قليل الدهن",
+    "en": "Lean minced meat",
+    "amount": {
+     "ar": "200 غم",
+     "en": "200 g"
+    },
+    "also": [
+     "لحم مفروم",
+     "لحم"
+    ]
+   },
+   {
+    "ar": "بيض",
+    "en": "Eggs",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "3",
+     "en": "3"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "ربع باقة",
+     "en": "¼ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة صغيرة",
+     "en": "1 tsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل المفروم بالزيت 5 دقائق.",
+    "أضف اللحم والبهارات، واطبخه حتى ينضج تماماً ويجف ماؤه.",
+    "أضف الطماطة المقطعة 7 دقائق.",
+    "اكسر البيض فوق الخليط، وغطِّه على نار هادئة حتى ينضج البيض تماماً.",
+    "رشّ المعدنوس وقدّمها."
+   ],
+   "en": [
+    "Soften the chopped onion in the oil for 5 minutes.",
+    "Add the meat and spices and cook until fully done and dry.",
+    "Add the chopped tomatoes for 7 minutes.",
+    "Crack the eggs over, cover, and cook on low until fully set.",
+    "Sprinkle with parsley and serve."
+   ]
+  }
+ },
+ {
+  "key": "spinach-eggs",
+  "title": {
+   "ar": "بيض بالسبانخ",
+   "en": "Eggs with spinach"
+  },
+  "slots": [
+   "breakfast",
+   "dinner"
+  ],
+  "minutes": 15,
+  "servings": 2,
+  "benefit": {
+   "ar": "حديد وبروتين",
+   "en": "Iron and protein"
+  },
+  "ingredients": [
+   {
+    "ar": "سبانخ",
+    "en": "Spinach",
+    "amount": {
+     "ar": "300 غم",
+     "en": "300 g"
+    },
+    "also": [
+     "سبيناغ"
+    ]
+   },
+   {
+    "ar": "بيض",
+    "en": "Eggs",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": []
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "نصف حبة",
+     "en": "½"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة صغيرة",
+     "en": "1 tsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل السبانخ جيداً أكثر من مرة وافرمه.",
+    "قلّب البصل بالزيت 3 دقائق، ثم أضف السبانخ حتى يذبل ويجف ماؤه.",
+    "اخفق البيض واسكبه فوقه.",
+    "اطبخه على نار هادئة حتى ينضج البيض تماماً."
+   ],
+   "en": [
+    "Wash the spinach well, more than once, and chop.",
+    "Cook the onion in the oil for 3 minutes, then add the spinach until wilted and dry.",
+    "Beat the eggs and pour over.",
+    "Cook on low heat until the eggs are fully set."
+   ]
+  }
+ },
+ {
+  "key": "lubia",
+  "title": {
+   "ar": "لوبيا بالثوم والليمون",
+   "en": "Black-eyed peas with garlic and lemon"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 60,
+  "servings": 4,
+  "benefit": {
+   "ar": "ألياف وبروتين نباتي",
+   "en": "Fibre and plant protein"
+  },
+  "ingredients": [
+   {
+    "ar": "لوبيا يابسة",
+    "en": "Black-eyed peas",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": [
+     "لوبيا"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "4 فصوص",
+     "en": "4 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "6 أكواب",
+     "en": "6 cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل اللوبيا واطبخها بالماء 40 دقيقة حتى تلين تماماً، ثم صفّها.",
+    "قلّب الثوم بالزيت نصف دقيقة دون أن يحترق.",
+    "أضف الطماطة المقطعة 5 دقائق، ثم اللوبيا 5 دقائق.",
+    "أضف الليمون وقدّمها دافئة أو باردة."
+   ],
+   "en": [
+    "Rinse the beans and cook in the water for 40 minutes until fully soft, then drain.",
+    "Warm the garlic in the oil for half a minute without burning.",
+    "Add the chopped tomatoes for 5 minutes, then the beans for 5 more.",
+    "Add the lemon and serve warm or cold."
+   ]
+  }
+ },
+ {
+  "key": "bulgur-tomato",
+  "title": {
+   "ar": "برغل بالطماطة",
+   "en": "Bulgur with tomatoes"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 30,
+  "servings": 4,
+  "benefit": {
+   "ar": "حبوب كاملة سريعة",
+   "en": "Quick whole grain"
+  },
+  "ingredients": [
+   {
+    "ar": "برغل",
+    "en": "Bulgur",
+    "amount": {
+     "ar": "كوبان خشن",
+     "en": "2 cups coarse"
+    },
+    "also": []
+   },
+   {
+    "ar": "طماطة",
+    "en": "Tomato",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": [
+     "بندورة",
+     "طماطم"
+    ]
+   },
+   {
+    "ar": "بصل",
+    "en": "Onion",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": []
+   },
+   {
+    "ar": "حمص",
+    "en": "Chickpeas",
+    "amount": {
+     "ar": "كوب مسلوق",
+     "en": "1 cup cooked"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوبان ونصف",
+     "en": "2½ cups"
+    },
+    "also": [],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "قلّب البصل المفروم بالزيت 5 دقائق.",
+    "أضف الطماطة المفرومة واطبخها 5 دقائق.",
+    "أضف البرغل المغسول والحمص والماء، واتركه يغلي.",
+    "غطِّه على نار هادئة 15 دقيقة، ثم اتركه يرتاح 5 دقائق."
+   ],
+   "en": [
+    "Soften the chopped onion in the oil for 5 minutes.",
+    "Add the chopped tomatoes and cook for 5 minutes.",
+    "Add the rinsed bulgur, chickpeas and water and bring to a boil.",
+    "Cover on low heat for 15 minutes, then rest for 5."
+   ]
+  }
+ },
+ {
+  "key": "lemon-shrimp",
+  "title": {
+   "ar": "روبيان بالثوم والليمون",
+   "en": "Garlic lemon shrimp"
+  },
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "minutes": 20,
+  "servings": 3,
+  "benefit": {
+   "ar": "بروتين عالي وسريع",
+   "en": "Quick and high in protein"
+  },
+  "ingredients": [
+   {
+    "ar": "روبيان",
+    "en": "Shrimp",
+    "amount": {
+     "ar": "نصف كيلو منظف",
+     "en": "500 g, cleaned"
+    },
+    "also": [
+     "جمبري",
+     "ربيان"
+    ]
+   },
+   {
+    "ar": "ثوم",
+    "en": "Garlic",
+    "amount": {
+     "ar": "4 فصوص",
+     "en": "4 cloves"
+    },
+    "also": []
+   },
+   {
+    "ar": "ليمون",
+    "en": "Lemon",
+    "amount": {
+     "ar": "1",
+     "en": "1"
+    },
+    "also": [
+     "نومي حامض",
+     "ليمون حامض"
+    ]
+   },
+   {
+    "ar": "معدنوس",
+    "en": "Parsley",
+    "amount": {
+     "ar": "ربع باقة",
+     "en": "¼ bunch"
+    },
+    "also": [
+     "بقدونس",
+     "كرفس"
+    ]
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "جفف الروبيان وتبّله بالفلفل الأسود والكمون.",
+    "سخّن الزيت وقلّب الثوم نصف دقيقة.",
+    "اطبخ الروبيان دقيقتين إلى ثلاث لكل جهة حتى يصير وردياً ومعتماً بالكامل.",
+    "أضف الليمون والمعدنوس وقدّمه فوراً."
+   ],
+   "en": [
+    "Dry the shrimp and season with black pepper and cumin.",
+    "Heat the oil and stir the garlic for half a minute.",
+    "Cook the shrimp 2 to 3 minutes a side until pink and opaque all through.",
+    "Add the lemon and parsley and serve at once."
+   ]
+  }
+ },
+ {
+  "key": "oat-pancakes",
+  "title": {
+   "ar": "فطائر الشوفان والموز",
+   "en": "Oat banana pancakes"
+  },
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "minutes": 20,
+  "servings": 3,
+  "benefit": {
+   "ar": "محلاة بالموز فقط",
+   "en": "Sweetened only with banana"
+  },
+  "ingredients": [
+   {
+    "ar": "شوفان",
+    "en": "Oats",
+    "amount": {
+     "ar": "كوب مطحون",
+     "en": "1 cup, ground"
+    },
+    "also": []
+   },
+   {
+    "ar": "موز",
+    "en": "Banana",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "بيض",
+    "en": "Eggs",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة صغيرة",
+     "en": "1 tsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اهرس الموز واخلطه مع البيض والشوفان، واتركه 5 دقائق.",
+    "ادهن مقلاة غير لاصقة بقليل من الزيت.",
+    "اسكب ملاعق من الخليط واطبخها على نار هادئة 2 إلى 3 دقائق لكل جهة.",
+    "تأكد أنها ناضجة من الداخل، وقدّمها مع فواكه."
+   ],
+   "en": [
+    "Mash the bananas with the eggs and oats and rest for 5 minutes.",
+    "Lightly oil a non-stick pan.",
+    "Drop in spoonfuls and cook on low for 2 to 3 minutes a side.",
+    "Check they are cooked inside, and serve with fruit."
+   ]
+  }
+ },
+ {
+  "key": "date-rice-pudding",
+  "title": {
+   "ar": "رز بحليب محلى بالتمر",
+   "en": "Rice pudding with dates"
+  },
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "minutes": 45,
+  "servings": 5,
+  "benefit": {
+   "ar": "بدون سكر مضاف",
+   "en": "No added sugar"
+  },
+  "ingredients": [
+   {
+    "ar": "رز",
+    "en": "Rice",
+    "amount": {
+     "ar": "نصف كوب",
+     "en": "½ cup"
+    },
+    "also": [
+     "تمن",
+     "أرز"
+    ]
+   },
+   {
+    "ar": "حليب",
+    "en": "Milk",
+    "amount": {
+     "ar": "4 أكواب",
+     "en": "4 cups"
+    },
+    "also": []
+   },
+   {
+    "ar": "تمر",
+    "en": "Dates",
+    "amount": {
+     "ar": "8 حبات",
+     "en": "8"
+    },
+    "also": []
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "اغسل الرز واطبخه بالماء 10 دقائق حتى يتشربه.",
+    "أضف الحليب واتركه على نار هادئة 25 دقيقة مع التحريك.",
+    "اهرس التمر المنزوع النوى بقليل من الحليب الدافئ وأضفه.",
+    "رشّ القرفة وقدّمه دافئاً أو بارداً."
+   ],
+   "en": [
+    "Rinse the rice and cook in the water for 10 minutes until absorbed.",
+    "Add the milk and simmer for 25 minutes, stirring often.",
+    "Mash the pitted dates with a little warm milk and stir in.",
+    "Dust with cinnamon and serve warm or cold."
+   ]
+  }
+ },
+ {
+  "key": "date-oat-balls",
+  "title": {
+   "ar": "كرات التمر والشوفان",
+   "en": "Date and oat balls"
+  },
+  "slots": [
+   "snack"
+  ],
+  "minutes": 15,
+  "servings": 6,
+  "benefit": {
+   "ar": "حلى بدون سكر مضاف",
+   "en": "A sweet with no added sugar"
+  },
+  "ingredients": [
+   {
+    "ar": "تمر",
+    "en": "Dates",
+    "amount": {
+     "ar": "كوب منزوع النوى",
+     "en": "1 cup, pitted"
+    },
+    "also": []
+   },
+   {
+    "ar": "شوفان",
+    "en": "Oats",
+    "amount": {
+     "ar": "كوب",
+     "en": "1 cup"
+    },
+    "also": []
+   },
+   {
+    "ar": "طحينة",
+    "en": "Tahini",
+    "amount": {
+     "ar": "ملعقتان كبيرتان",
+     "en": "2 tbsp"
+    },
+    "also": [
+     "راشي"
+    ]
+   }
+  ],
+  "steps": {
+   "ar": [
+    "حمّص الشوفان في مقلاة جافة 5 دقائق مع التحريك، واتركه يبرد.",
+    "اهرس التمر مع الطحينة حتى يصير عجينة.",
+    "أضف الشوفان واعجنه.",
+    "شكّله كرات صغيرة وبرّدها. قطّعها للأطفال الصغار حتى لا يختنقوا بها."
+   ],
+   "en": [
+    "Toast the oats in a dry pan for 5 minutes, stirring, and cool.",
+    "Mash the dates with the tahini into a paste.",
+    "Knead in the oats.",
+    "Roll into small balls and chill. Cut them up for young children, who could choke."
+   ]
+  }
+ },
+ {
+  "key": "banana-smoothie",
+  "title": {
+   "ar": "عصير الموز والشوفان",
+   "en": "Banana oat smoothie"
+  },
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "minutes": 5,
+  "servings": 2,
+  "benefit": {
+   "ar": "فطور سريع بدون سكر",
+   "en": "Quick breakfast, no sugar"
+  },
+  "ingredients": [
+   {
+    "ar": "موز",
+    "en": "Banana",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   },
+   {
+    "ar": "حليب",
+    "en": "Milk",
+    "amount": {
+     "ar": "كوبان",
+     "en": "2 cups"
+    },
+    "also": []
+   },
+   {
+    "ar": "شوفان",
+    "en": "Oats",
+    "amount": {
+     "ar": "3 ملاعق كبيرة",
+     "en": "3 tbsp"
+    },
+    "also": []
+   },
+   {
+    "ar": "تمر",
+    "en": "Dates",
+    "amount": {
+     "ar": "2",
+     "en": "2"
+    },
+    "also": []
+   }
+  ],
+  "steps": {
+   "ar": [
+    "انزع نوى التمر.",
+    "اخلط الموز والحليب والشوفان والتمر بالخلاط دقيقة حتى ينعم.",
+    "اشربه مباشرة، أو احفظه في الثلاجة إلى نفس اليوم فقط."
+   ],
+   "en": [
+    "Pit the dates.",
+    "Blend the bananas, milk, oats and dates for a minute until smooth.",
+    "Drink at once, or chill and finish the same day."
+   ]
+  }
+ },
+ {
+  "key": "baked-apples",
+  "title": {
+   "ar": "تفاح بالفرن بالقرفة",
+   "en": "Baked cinnamon apples"
+  },
+  "slots": [
+   "snack"
+  ],
+  "minutes": 40,
+  "servings": 4,
+  "benefit": {
+   "ar": "حلى خفيف من الفاكهة",
+   "en": "A light fruit dessert"
+  },
+  "ingredients": [
+   {
+    "ar": "تفاح",
+    "en": "Apple",
+    "amount": {
+     "ar": "4",
+     "en": "4"
+    },
+    "also": []
+   },
+   {
+    "ar": "جوز",
+    "en": "Walnuts",
+    "amount": {
+     "ar": "ربع كوب مفروم",
+     "en": "¼ cup, chopped"
+    },
+    "also": []
+   },
+   {
+    "ar": "تمر",
+    "en": "Dates",
+    "amount": {
+     "ar": "4 حبات",
+     "en": "4"
+    },
+    "also": []
+   },
+   {
+    "ar": "ماء",
+    "en": "Water",
+    "amount": {
+     "ar": "نصف كوب",
+     "en": "½ cup"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "سخّن الفرن على 180 درجة مئوية.",
+    "احفر وسط التفاح دون أن تصل إلى القاع.",
+    "اخلط الجوز والتمر المفروم والقرفة واحشِ بها التفاح.",
+    "ضعه في صينية مع الماء واخبزه 30 دقيقة حتى يلين.",
+    "اتركه يبرد قليلاً، لأن الحشوة تبقى حارة."
+   ],
+   "en": [
+    "Heat the oven to 180°C.",
+    "Core the apples without cutting through the base.",
+    "Mix the walnuts, chopped dates and cinnamon and fill the apples.",
+    "Stand in a tray with the water and bake 30 minutes until soft.",
+    "Cool a little, since the filling stays hot."
+   ]
+  }
+ },
+ {
+  "key": "roasted-chickpeas",
+  "title": {
+   "ar": "حمص محمص بالفرن",
+   "en": "Crunchy roasted chickpeas"
+  },
+  "slots": [
+   "snack"
+  ],
+  "minutes": 45,
+  "servings": 4,
+  "benefit": {
+   "ar": "بديل صحي للچبس",
+   "en": "A healthier crunchy snack"
+  },
+  "ingredients": [
+   {
+    "ar": "حمص",
+    "en": "Chickpeas",
+    "amount": {
+     "ar": "كوبان مسلوق",
+     "en": "2 cups cooked"
+    },
+    "also": []
+   },
+   {
+    "ar": "زيت زيتون",
+    "en": "Olive oil",
+    "amount": {
+     "ar": "ملعقة كبيرة",
+     "en": "1 tbsp"
+    },
+    "also": [
+     "زيت"
+    ],
+    "staple": true
+   },
+   {
+    "ar": "ملح وبهارات",
+    "en": "Salt and spices",
+    "amount": {
+     "ar": "حسب الذوق، والأقل أفضل",
+     "en": "to taste, less is better"
+    },
+    "also": [],
+    "staple": true
+   }
+  ],
+  "steps": {
+   "ar": [
+    "صفِّ الحمص وجففه جيداً بمنشفة نظيفة.",
+    "اخلطه مع الزيت والكمون والبابريكا.",
+    "وزّعه على صينية بطبقة وحدة، واخبزه على 200 درجة مئوية 30 إلى 35 دقيقة مع هزّه.",
+    "اتركه يبرد حتى يقرمش. لا تقدّمه للأطفال دون 5 سنوات لأنه صلب وقد يسبب الاختناق."
+   ],
+   "en": [
+    "Drain the chickpeas and dry well with a clean towel.",
+    "Toss with the oil, cumin and paprika.",
+    "Spread in one layer and bake at 200°C for 30 to 35 minutes, shaking the tray.",
+    "Cool until crisp. Do not give to children under 5, as they are hard and could cause choking."
+   ]
+  }
  }
 ]

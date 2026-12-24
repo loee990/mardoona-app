@@ -22,19 +22,22 @@
   <title>مرضونة</title>
 
   <style>
-    html, body { height: 100%; margin: 0; background: #FBF7EF; }
-    #loading { position: fixed; inset: 0; display: grid; place-items: center; }
+    html, body { height: 100%; margin: 0; background: #FBF7EF; color: #4A5530; }
+    #loading { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px; font: 16px -apple-system, system-ui, sans-serif; }
     #loading img { width: 96px; height: 96px; border-radius: 22px; }
-    @media (prefers-color-scheme: dark) { html, body { background: #1D2016; } }
+    #track { width: 200px; height: 6px; border-radius: 3px; background: #5E6C3A33; overflow: hidden; }
+    #bar { width: 0; height: 100%; border-radius: 3px; background: #7C8C50; }
+    #note { margin: 0; min-height: 1.5em; }
+    @media (prefers-color-scheme: dark) { html, body { background: #1D2016; color: #E4E3D2; } }
   </style>
 </head>
 <body>
-  <div id="loading"><img src="icons/Icon-192.png" alt="مرضونة"></div>
-  <script>
-    addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());
-    // Keeps the app opening without internet.
-    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
-  </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <div id="loading" dir="rtl">
+    <img src="icons/Icon-192.png" alt="مرضونة">
+    <div id="track"><div id="bar"></div></div>
+    <p id="note" role="status"></p>
+  </div>
+  <script>addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());</script>
+  <script src="loader.js"></script>
 </body>
 </html>

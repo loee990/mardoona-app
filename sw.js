@@ -1,30 +1,39 @@
-// Lets the installed app open without internet. It stores the app's own files
-// only; family data lives in the browser's database and never passes here.
-// tool/build_web.sh fills in the two values below.
-const VERSION = '6e367f67ad34dcad';
-const FILES = ["./", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/assets/branding/app_icon.svg", "assets/assets/branding/logo_dark.svg", "assets/assets/branding/logo_light.svg", "assets/assets/branding/mark_dark.svg", "assets/assets/branding/mark_light.svg", "assets/assets/data/recipes.json", "assets/assets/fonts/IBMPlexSansArabic-Bold.ttf", "assets/assets/fonts/IBMPlexSansArabic-Medium.ttf", "assets/assets/fonts/IBMPlexSansArabic-Regular.ttf", "assets/assets/fonts/IBMPlexSansArabic-SemiBold.ttf", "assets/fonts/MaterialIcons-Regular.otf", "assets/fonts/fallback/Roboto-Regular.ttf", "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf", "assets/packages/flutter_local_notifications_web/web/notifications_service_worker.js", "assets/packages/material_ui/shaders/ink_sparkle.frag", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "drift_worker.js", "favicon.png", "flutter.js", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "icons/apple-touch-icon.png", "index.html", "main.dart.js", "manifest.json", "sqlite3.wasm"];
+// Serves the app's own files from this device, so it opens at once and without
+// internet. index.html downloads them; this only hands them out. Family data
+// lives in the browser's database and never passes here.
+const META = 'mardoona-meta', FILES = 'mardoona-files-';
 
-self.addEventListener('install', (e) => {
-  self.skipWaiting();
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
-});
+self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== VERSION) await caches.delete(k);
+    // Caches left by the first version of this file.
+    for (const k of await caches.keys()) if (!k.startsWith('mardoona-')) await caches.delete(k);
     await self.clients.claim();
   })());
 });
 
+async function version(opening) {
+  const meta = await caches.open(META);
+  const next = opening && await meta.match('next');
+  if (next) {
+    // A newer version finished downloading while the app was last open.
+    const v = await next.text();
+    await meta.put('current', new Response(v));
+    await meta.delete('next');
+    for (const k of await caches.keys()) if (k.startsWith(FILES) && k !== FILES + v) await caches.delete(k);
+    return v;
+  }
+  return (await meta.match('current'))?.text();
+}
+
 self.addEventListener('fetch', (e) => {
-  const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin || VERSION === 'dev') return;
+  const url = new URL(e.request.url), opening = e.request.mode === 'navigate';
+  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.includes('/boot/')) return;
   e.respondWith((async () => {
-    const cache = await caches.open(VERSION);
-    const hit = await cache.match(e.request, { ignoreSearch: true });
-    if (hit) return hit;
-    const r = await fetch(e.request);
-    if (r.ok) await cache.put(e.request, r.clone());
-    return r;
+    const v = await version(opening);
+    const hit = v && await (await caches.open(FILES + v)).match(opening ? './' : e.request, { ignoreSearch: true });
+    // Until the app is on the device, always ask for the latest page.
+    return hit || (opening ? fetch(e.request.url, { cache: 'no-cache' }) : fetch(e.request));
   })());
 });
