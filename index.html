@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <!-- Relative, so the app works from any address or folder. -->
+  <base href="./">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="مرضونة: رفيق العائلة للصحة والبيت.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#FBF7EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1D2016" media="(prefers-color-scheme: dark)">
+
+  <!-- Add to Home Screen -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="مرضونة">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>مرضونة</title>
+
+  <style>
+    html, body { height: 100%; margin: 0; background: #FBF7EF; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; }
+    @media (prefers-color-scheme: dark) { html, body { background: #1D2016; } }
+  </style>
+</head>
+<body>
+  <div id="loading"><img src="icons/Icon-192.png" alt="مرضونة"></div>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());
+    // Keeps the app opening without internet.
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
