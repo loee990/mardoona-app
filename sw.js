@@ -30,6 +30,11 @@ async function version(opening) {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url), opening = e.request.mode === 'navigate';
   if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.includes('/boot/')) return;
+  if (url.pathname.endsWith('/calendar.ics')) {
+    // Written by the app just before it is opened (calendar_link_web.dart).
+    e.respondWith((async () => await (await caches.open('mardoona-calendar')).match(e.request, { ignoreSearch: true }) || new Response('', { status: 404 }))());
+    return;
+  }
   e.respondWith((async () => {
     const v = await version(opening);
     const hit = v && await (await caches.open(FILES + v)).match(opening ? './' : e.request, { ignoreSearch: true });

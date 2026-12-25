@@ -162,7 +162,8 @@
       // An installed app is often brought back rather than opened again.
       document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
       addEventListener('online', check);
-      navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+      // Registering again does not look for a newer worker by itself.
+      navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
       return;
     }
     note.textContent = 'يتحمّل أول مرة بس…';
