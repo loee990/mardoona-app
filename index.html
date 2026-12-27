@@ -41,7 +41,13 @@
     <div id="track"><div id="bar"></div></div>
     <p id="note" role="status"></p>
   </div>
-  <script>addEventListener('flutter-first-frame', () => document.getElementById('loading').remove());</script>
+  <script>
+    addEventListener('flutter-first-frame', () => {
+      document.getElementById('loading').remove();
+      // From here on the app sets this to the color of the chosen theme.
+      document.querySelectorAll('meta[name=theme-color][media]').forEach((m) => m.remove());
+    });
+  </script>
   <script src="loader.js"></script>
 </body>
 </html>
