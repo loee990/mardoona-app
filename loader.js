@@ -5,6 +5,11 @@
 (() => {
   const META = 'mardoona-meta', PARTS = 'mardoona-parts', FILES = 'mardoona-files-';
   const STALL = 20000, AT_ONCE = 3;
+  // An update is installed before the app opens, but a weak connection must not
+  // keep a family from its medicines: past these limits the app opens as it is.
+  const LOOK = 4000, SILENT = 10000, LONGEST = 60000;
+  // Coming back after this long counts as opening the app.
+  const AWAY = 5 * 60000;
   const bar = document.getElementById('bar'), note = document.getElementById('note');
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   class Gone extends Error {}
@@ -127,22 +132,69 @@
     document.body.append(b);
   }
 
+  const latest = async () => JSON.parse(await (await get(`boot/list.json?${Date.now()}`, { cache: 'no-store' })).text());
+
+  /** Downloads [boot] for sw.js to swap in at the next opening, once at a time. */
+  let preparing;
+  const prepare = (boot, onProgress) => preparing ??= (async () => {
+    const meta = await caches.open(META);
+    if ((await (await meta.match('next'))?.text()) === boot.version) return;
+    await install(boot, onProgress);
+    await meta.put('next', new Response(boot.version));
+  })().finally(() => { preparing = null; });
+
+  /** Reloads into [version], at most once per visit so that it can never loop. */
+  function swap(version) {
+    if (sessionStorage.getItem('mardoona-update') === version) return false;
+    sessionStorage.setItem('mardoona-update', version);
+    location.reload();
+    return true;
+  }
+
+  /** Installs a newer version before the app opens. True when the page is reloading. */
+  async function updateFirst(current) {
+    if (!navigator.onLine) return false;
+    const boot = await Promise.race([latest(), wait(LOOK)]);
+    if (!boot || boot.version === current) return false;
+    const began = Date.now();
+    let heard = began, done = false;
+    note.textContent = 'اكو تحديث جديد، دينزل…';
+    const ready = prepare(boot, (n, total) => {
+      heard = Date.now();
+      const share = total ? Math.min(100, Math.floor(n * 100 / total)) : 100;
+      bar.style.width = `${share}%`;
+      note.textContent = `اكو تحديث جديد، دينزل… ${share}%`;
+    }).then(() => true).finally(() => { done = true; });
+    const tooSlow = (async () => {
+      while (!done && Date.now() - heard < SILENT && Date.now() - began < LONGEST) await wait(500);
+      return done && ready;
+    })();
+    // What arrived is kept, and the rest continues while the app is in use.
+    return await Promise.race([ready, tooSlow]) && swap(boot.version);
+  }
+
   let checking = false, checked = 0;
-  async function update(current) {
+  /** Looks for a newer version while the app is open. [untouched] says whether
+      it may still reload by itself without taking anything from the person. */
+  async function update(current, untouched = () => false) {
     if (checking || Date.now() - checked < 60000) return;
     checking = true;
     try {
-      const boot = JSON.parse(await (await get(`boot/list.json?${Date.now()}`, { cache: 'no-store' })).text());
-      const meta = await caches.open(META);
-      if (boot.version !== current && (await (await meta.match('next'))?.text()) !== boot.version) {
-        await install(boot);
-        await meta.put('next', new Response(boot.version));
+      const boot = await latest();
+      if (boot.version !== current) {
+        await prepare(boot);
+        if (!untouched() || !swap(boot.version)) offer();
       }
-      if (boot.version !== current) offer();
       checked = Date.now();
     } finally {
       checking = false;
     }
+  }
+
+  function deepFocus() {
+    let e = document.activeElement;
+    while (e?.shadowRoot?.activeElement) e = e.shadowRoot.activeElement;
+    return e;
   }
 
   async function controlled() {
@@ -157,14 +209,22 @@
   async function open() {
     const current = await (await (await caches.open(META)).match('current'))?.text();
     if (current) {
-      const check = () => update(current).catch(() => {});
-      addEventListener('flutter-first-frame', check);
+      const check = (untouched) => update(current, untouched).catch(() => {});
+      addEventListener('flutter-first-frame', () => check());
       // An installed app is often brought back rather than opened again.
-      document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check());
-      addEventListener('online', check);
+      let left = Date.now(), touched = false;
+      for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => { touched = true; }, true);
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState !== 'visible') { left = Date.now(); return; }
+        const back = Date.now() - left > AWAY;
+        touched = false;
+        // Someone may have left in the middle of typing; they get the button instead.
+        check(() => back && !touched && !/^(input|textarea)$/i.test(deepFocus()?.tagName ?? ''));
+      });
+      addEventListener('online', () => check());
       // Registering again does not look for a newer worker by itself.
       navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
-      return;
+      return updateFirst(current).catch(() => false);
     }
     note.textContent = 'يتحمّل أول مرة بس…';
     await controlled();
@@ -191,5 +251,5 @@
   }
 
   // Without storage or a service worker, as in some in-app browsers, load it plainly.
-  open().catch((e) => { console.warn('plain start:', e); note.textContent = 'يتحمّل…'; }).then(start);
+  open().catch((e) => { console.warn('plain start:', e); note.textContent = 'يتحمّل…'; }).then((reloading) => reloading || start());
 })();
